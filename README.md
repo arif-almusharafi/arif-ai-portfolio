@@ -1,4 +1,4 @@
-# Arif Al-Musharafi — AI Portfolio
+# Arif Almishrafi — AI Portfolio
 
 Personal portfolio website highlighting my work in artificial intelligence, computer vision, data science, and software development.
 
