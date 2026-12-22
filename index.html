@@ -4,41 +4,213 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Portfolio of Arif Al-Musharafi — AI Engineer specializing in computer vision, machine learning, and applied AI solutions.">
+  <meta name="theme-color" content="#0D0D12">
   <title>Arif Al-Musharafi | AI Engineer</title>
+  <link rel="preload" href="assets/fonts/press-start-2p.woff2" as="font" type="font/woff2" crossorigin>
   <style>
-    :root{--ink:#07090c;--panel:#0e1218;--line:rgba(255,255,255,.11);--text:#f4f7fb;--muted:#929aa7;--cyan:#70e8ff;--violet:#9d8cff}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--ink)}body{margin:0;background:var(--ink);color:var(--text);font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}.shell{width:min(1180px,calc(100% - 48px));margin:auto}
-    nav{height:86px;width:min(1280px,calc(100% - 48px));margin:auto;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:20}.brand{font-size:22px;font-weight:900;letter-spacing:.08em}.brand span,.eyebrow{color:var(--cyan)}.links{display:flex;gap:36px;color:#aeb5c0;font-size:15px}.links a:hover{color:#fff}.talk,.btn{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:700}.talk{border:1px solid var(--line);padding:11px 16px;border-radius:999px;background:rgba(255,255,255,.03)}
-    .hero{min-height:690px;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:60px;padding:74px 0 80px}.hero-copy{position:relative;z-index:5}.available{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(112,232,255,.25);padding:8px 13px;border-radius:999px;color:#b5c7cd;font-size:14px;margin-bottom:35px;background:rgba(112,232,255,.04)}.available b{width:7px;height:7px;background:#57efad;border-radius:50%;box-shadow:0 0 14px #57efad}.eyebrow{letter-spacing:.2em;font-size:13px;font-weight:800;margin:0 0 19px}
-    h1,h2,h3,p{margin-top:0}.hero h1{font-size:clamp(53px,6.3vw,88px);line-height:.98;letter-spacing:-.055em;max-width:790px;margin-bottom:28px}.hero h1 em{color:transparent;-webkit-text-stroke:1px var(--cyan);font-style:normal;text-shadow:0 0 35px rgba(112,232,255,.13)}.intro{max-width:610px;color:#abb2bd;font-size:18px;line-height:1.7}.actions{display:flex;align-items:center;gap:27px;margin-top:32px}.btn{padding:15px 20px;color:#050709;background:var(--cyan);border-radius:6px;box-shadow:0 10px 40px rgba(112,232,255,.15)}.cv{color:#c8ced7;font-size:14px;border-bottom:1px solid #68717e;padding:6px 0}.social{display:flex;gap:25px;margin-top:48px}.social a{color:#7f8996;font-size:12px}.social a:hover{color:var(--cyan)}
-    .portrait-wrap{height:570px;position:relative;display:grid;place-items:center}.portrait{width:min(430px,90%);height:540px;position:relative;border-radius:220px 220px 28px 28px;overflow:hidden;border:1px solid rgba(112,232,255,.32);background:#232933;box-shadow:0 0 90px rgba(69,141,178,.18)}.portrait img{width:100%;height:100%;object-fit:cover;object-position:56% center;filter:saturate(.8) contrast(1.05)}.portrait:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 58%,rgba(7,9,12,.8))}.orbit{position:absolute;width:550px;height:550px;border:1px solid rgba(112,232,255,.12);border-radius:50%}.chip{position:absolute;z-index:4;padding:10px 13px;background:rgba(8,12,17,.83);backdrop-filter:blur(14px);border:1px solid var(--line);font-size:10px;letter-spacing:.13em;box-shadow:0 12px 30px rgba(0,0,0,.35)}.chip.ai{right:-10px;top:22%;color:var(--cyan)}.chip.place{left:-5px;bottom:10%;color:#ccd2db}
-    .signal{border-block:1px solid var(--line);padding:18px max(24px,calc((100vw - 1180px)/2));display:flex;justify-content:space-between;color:#7f8996;font-size:12px;letter-spacing:.12em;white-space:nowrap}.work,.experience,.skills{padding:120px 0}.heading{display:flex;justify-content:space-between;align-items:end;gap:50px;margin-bottom:56px}.heading h2,.experience h2{font-size:clamp(38px,4.7vw,62px);line-height:1.05;letter-spacing:-.04em;max-width:680px;margin-bottom:0}.heading>p{color:var(--muted);max-width:390px;line-height:1.7;margin:0;font-size:17px}
-    .project-list{display:grid;gap:18px}.project{position:relative;display:grid;grid-template-columns:80px 1fr 220px;gap:28px;padding:36px;border:1px solid var(--line);background:linear-gradient(110deg,rgba(255,255,255,.045),rgba(255,255,255,.015));overflow:hidden;transition:.3s}.project:hover{transform:translateY(-3px);border-color:rgba(112,232,255,.3)}.num{color:#727c89;font-size:14px;letter-spacing:.15em}.label{color:var(--cyan);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:15px}.violet .label{color:var(--violet)}.project h3{font-size:30px;letter-spacing:-.025em;margin-bottom:13px}.desc{max-width:680px;color:#aab1bc;line-height:1.7;font-size:16px}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}.tags span{border:1px solid var(--line);padding:8px 11px;color:#bdc4ce;font-size:12px;background:rgba(255,255,255,.025)}.project-link{display:inline-flex;align-items:center;gap:8px;margin-top:24px;padding-bottom:5px;border-bottom:1px solid rgba(112,232,255,.45);color:var(--cyan);font-size:14px;font-weight:700}.project-link:hover{color:#fff;border-color:#fff}.metrics{border-left:1px solid var(--line);padding-left:32px;display:grid;gap:15px}.metrics div{display:flex;flex-direction:column;justify-content:center}.metrics strong{font-size:23px}.metrics span{color:#89929f;text-transform:uppercase;font-size:11px;letter-spacing:.12em;margin-top:4px}
-    .experience{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;border-top:1px solid var(--line)}.timeline article{display:grid;grid-template-columns:170px 1fr;gap:28px;padding:32px 0;border-bottom:1px solid var(--line)}.date{color:#89929f;font-size:12px;letter-spacing:.08em}.timeline article div>p:first-child{color:var(--cyan);font-size:13px;letter-spacing:.06em}.timeline h3{font-size:25px;margin-bottom:10px}.muted{color:#aab1bc;font-size:16px;line-height:1.7}.skills{border-top:1px solid var(--line)}.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill-grid article{padding:30px;border:1px solid var(--line);background:var(--panel)}.skill-grid .icon{color:var(--cyan);font-size:28px;margin-bottom:50px}.skill-grid h3{font-size:20px}.skill-grid p{color:#aab1bc;font-size:15px;line-height:1.75;margin:0}
-    footer{position:relative;text-align:center;padding:125px 0 45px;border-top:1px solid var(--line)}footer h2{font-size:clamp(42px,6vw,76px);letter-spacing:-.05em;margin-bottom:28px}footer>a{display:inline-flex;color:var(--cyan);font-size:17px;border-bottom:1px solid rgba(112,232,255,.4);padding-bottom:8px}.foot{display:flex;justify-content:space-between;color:#4f5762;font-size:9px;letter-spacing:.14em;margin-top:110px}
-    @media(max-width:900px){.links{display:none}.hero{grid-template-columns:1fr}.portrait-wrap{height:520px}.project{grid-template-columns:45px 1fr}.metrics{grid-column:2;border-left:0;border-top:1px solid var(--line);padding:20px 0 0;grid-template-columns:repeat(3,1fr)}.experience{grid-template-columns:1fr}.skill-grid{grid-template-columns:1fr}.signal span:nth-child(even){display:none}}
-    @media(max-width:600px){.shell,nav{width:calc(100% - 30px)}.talk{font-size:0}.hero{gap:25px;padding-top:55px}.hero h1{font-size:49px}.intro{font-size:16px}.portrait-wrap{height:430px}.portrait{height:410px;width:92%}.orbit{display:none}.chip{font-size:8px}.heading{display:block}.heading>p{margin-top:25px}.project{grid-template-columns:1fr;padding:25px}.num{display:none}.metrics{grid-column:1}.project h3{font-size:24px}.timeline article{grid-template-columns:1fr;gap:12px}.work,.experience,.skills{padding:85px 0}.signal{justify-content:center}.signal span:not(:first-child){display:none}.foot{gap:20px;line-height:1.5}footer>a{font-size:13px}}
+    /* Same palette as the GitHub profile README: ink, purple, peach */
+    @font-face{font-family:"Press Start 2P";src:url(assets/fonts/press-start-2p.woff2) format("woff2");font-display:swap}
+    :root{--ink:#0D0D12;--purple:#6E4A8E;--peach:#F2A97E;--text:#ECE8F1;--muted:#A9A2B5;--line:#2C2637;--card:#14121B}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;background:var(--ink)}
+    body{margin:0;color:var(--text);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;overflow-x:hidden}
+    h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}
+    a{color:var(--peach);text-underline-offset:4px}
+    a:focus-visible{outline:2px solid var(--peach);outline-offset:3px;border-radius:4px}
+    .shell{width:min(1012px,calc(100% - 40px));margin:auto}
+
+    .banner,.end{position:relative;overflow:hidden;background:linear-gradient(90deg,var(--ink),var(--purple))}
+    .banner{height:270px}
+    .end{height:120px;margin-top:72px;transform:scaleY(-1);background:linear-gradient(90deg,var(--purple),var(--ink))}
+    .wave{position:absolute;left:0;bottom:-1px;width:200%;height:80px;fill:var(--ink);animation:drift 18s linear infinite}
+    .wave.back{opacity:.4;height:112px;animation-duration:26s;animation-direction:reverse}
+    .end .wave.back{height:92px}.end .wave{height:62px}
+    @keyframes drift{to{transform:translateX(-50%)}}
+    nav{position:relative;z-index:2;display:flex;justify-content:flex-end;gap:28px;padding-top:20px}
+    nav a{color:var(--text);font-size:15px;text-decoration:none;padding:6px 0}nav a:hover{text-decoration:underline}
+    h1{position:relative;z-index:2;margin-top:34px;text-align:center;color:var(--peach);font-size:clamp(32px,5vw,46px);line-height:1.2;font-weight:700}
+
+    .typing{height:40px;margin:18px 0 44px;display:flex;align-items:center;justify-content:center;color:var(--peach);font:14px/1 "Press Start 2P",monospace;white-space:nowrap}
+    .typing i{width:2px;height:18px;margin-left:4px;background:var(--peach);animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+
+    .intro{display:grid;grid-template-columns:220px 1fr;gap:48px;align-items:center}
+    .avatar{width:220px;height:220px;border-radius:50%;object-fit:cover;object-position:53% 0;border:3px solid var(--purple)}
+    .lead{font-size:clamp(25px,3.2vw,34px);line-height:1.25;font-weight:600;text-wrap:balance}
+    .intro p+p{margin-top:14px;color:var(--muted);font-size:17px;max-width:60ch}
+    .badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+    .badge{display:inline-flex;font:11px/30px Verdana,"DejaVu Sans",sans-serif;letter-spacing:.09em;text-decoration:none;color:#fff;border:1px solid var(--purple);border-radius:3px;overflow:hidden}
+    .badge span{display:flex;align-items:center;gap:8px;padding:0 11px;text-transform:uppercase}
+    .badge b{padding:0 12px;background:var(--purple)}
+    .badge svg{width:14px;height:14px;fill:var(--peach)}
+    .badge:hover{border-color:var(--peach)}
+
+    section{padding-top:64px;scroll-margin-top:0}
+    h2{font-size:26px;line-height:1.3;font-weight:600;padding-bottom:10px;margin-bottom:20px;border-bottom:1px solid var(--line)}
+    .sub{color:var(--muted);margin-bottom:24px;max-width:65ch}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .card{display:flex;flex-direction:column;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:6px;transition:border-color .2s}
+    .card:hover{border-color:var(--purple)}
+    .label{color:var(--muted);font-size:13px}
+    .card h3{margin:4px 0 8px;font-size:19px;line-height:1.35;font-weight:600}
+    .card h3 a{text-decoration:none}.card h3 a:hover{text-decoration:underline}
+    .desc{color:#C9C3D2;font-size:15px}
+    .tags{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 20px}
+    .tags li{padding:2px 10px;border-radius:99px;background:rgba(110,74,142,.3);color:#DCCBEB;font-size:12.5px}
+    .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+    .metrics div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+    .metrics dd{color:var(--peach);font-size:16px;font-weight:600;line-height:1.3}.metrics dt{color:var(--muted);font-size:12.5px}
+
+    .timeline article{display:grid;grid-template-columns:190px 1fr;gap:24px;padding:20px 0}
+    .timeline article+article{border-top:1px solid var(--line)}
+    .date{color:var(--muted);font-size:14px;padding-top:2px}
+    .timeline h3{font-size:19px;font-weight:600;line-height:1.4;margin:2px 0 6px}
+    .timeline article div>p:first-child{color:var(--peach);font-size:15px}
+    .muted{color:var(--muted)}
+
+    .icons{display:grid;grid-template-columns:repeat(8,48px);gap:9px;margin-bottom:32px}.icons img{display:block}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+    .skills h3{font-size:17px;font-weight:600;margin-bottom:6px}.skills p{color:var(--muted);font-size:15px}
+    footer{text-align:center;color:var(--muted);font-size:14px;padding:22px 0 28px}
+
+    @media(max-width:760px){
+      .grid,.skills{grid-template-columns:1fr}.skills{gap:22px}
+      .intro{grid-template-columns:1fr;gap:28px}.avatar{width:168px;height:168px;margin:auto}
+      .banner{height:230px}nav{justify-content:center;gap:22px}h1{margin-top:22px}
+      .typing{font-size:10.5px;margin:8px 0 28px}
+      .timeline article{grid-template-columns:1fr;gap:4px}
+      .icons{grid-template-columns:repeat(auto-fill,48px)}.metrics dd{font-size:14px}
+      section{padding-top:52px}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wave,.typing i{animation:none}}
   </style>
 </head>
 <body>
-  <nav><a class="brand" href="#top">ARIF<span>.</span></a><div class="links"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a></div><a class="talk" href="#contact">Let's talk ↘</a></nav>
-  <main>
-    <section class="hero shell" id="top">
-      <div class="hero-copy"><div class="available"><b></b> Open to AI opportunities in Riyadh</div><p class="eyebrow">AI ENGINEER · COMPUTER VISION · DATA</p><h1>I build intelligent systems that <em>see</em>, analyze &amp; act.</h1><p class="intro">Artificial Intelligence graduate turning machine learning research and complex data into practical, production-minded solutions.</p><div class="actions"><a class="btn" href="#work">Explore my work ↗</a><a class="cv" href="assets/Arif-Almishrafi-CV-AI.pdf" target="_blank" type="application/pdf">View résumé (PDF)</a></div><div class="social"><a href="https://github.com/arif-almusharafi" target="_blank">⌨ GitHub</a><a href="http://www.linkedin.com/in/arif-almishrafi-45612b2a7" target="_blank">↗ LinkedIn</a></div></div>
-      <div class="portrait-wrap"><div class="orbit"></div><div class="portrait"><img src="arif-portrait.jpg" alt="Arif Al-Musharafi"></div><div class="chip ai">✦ AI SOLUTIONS</div><div class="chip place">⌖ RIYADH, SAUDI ARABIA</div></div>
+  <header class="banner" id="top">
+    <nav class="shell"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+    <h1>Arif Al-Musharafi</h1>
+    <svg class="wave back" viewBox="0 0 2400 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40Q150 0 300 40T600 40T900 40T1200 40T1500 40T1800 40T2100 40T2400 40V90H0Z"/></svg><svg class="wave front" viewBox="0 0 2400 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40Q150 0 300 40T600 40T900 40T1200 40T1500 40T1800 40T2100 40T2400 40V90H0Z"/></svg>
+  </header>
+  <main class="shell">
+    <p class="typing" role="img" aria-label="AI Engineer (Entry-Level), Full-Stack AI Apps, Computer Vision + LLM Agents"><span id="typed" aria-hidden="true">AI Engineer (Entry-Level)</span><i></i></p>
+    <div class="intro">
+      <img class="avatar" src="arif-portrait.jpg" width="220" height="220" alt="Arif Al-Musharafi">
+      <div>
+        <p class="lead">I build intelligent systems that see, analyze &amp; act.</p>
+        <p>Artificial Intelligence graduate turning machine learning research and complex data into practical, production-minded solutions. Open to AI opportunities in Riyadh.</p>
+        <div class="badges">
+          <a class="badge" href="assets/Arif-Almishrafi-CV-AI.pdf" target="_blank" rel="noopener noreferrer"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 1h10l5 5v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1Zm9 2v4h4ZM7 11v2h10v-2Zm0 5v2h7v-2Z"/></svg>Résumé</span><b>View PDF</b></a>
+          <a class="badge" href="https://www.linkedin.com/in/arif-almishrafi-45612b2a7" target="_blank" rel="noopener noreferrer"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</span><b>Arif Al-mishrafi</b></a>
+          <a class="badge" href="https://github.com/arif-almusharafi" target="_blank" rel="noopener noreferrer"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</span><b>arif-almusharafi</b></a>
+        </div>
+      </div>
+    </div>
+
+    <section id="work">
+      <h2>Selected Work</h2>
+      <p class="sub">Projects where AI, data, and software engineering come together to solve concrete problems.</p>
+      <div class="grid">
+      <article class="card">
+        <p class="label">Computer Vision · Graduation Project</p>
+        <h3><a href="https://github.com/arif-almusharafi/construction-safety-monitoring-yolov8" target="_blank" rel="noopener noreferrer">AI-Powered Safety Monitoring</a></h3>
+        <p class="desc">A real-time construction safety system that detects PPE violations, records alerts, and turns live camera feeds into actionable safety insights.</p>
+        <ul class="tags"><li>YOLOv8</li><li>Python</li><li>Streamlit</li><li>OpenCV</li><li>SQLite</li></ul>
+        <dl class="metrics"><div><dt>Precision</dt><dd>91%</dd></div><div><dt>mAP@50</dt><dd>88%</dd></div><div><dt>Detection</dt><dd>Live</dd></div></dl>
+      </article>
+      <article class="card">
+        <p class="label">Full-Stack Analytics · Internship</p>
+        <h3>Procurement Intelligence Dashboard</h3>
+        <p class="desc">An end-to-end analytics platform for procurement teams—from raw-data preparation and database design to APIs, interactive KPIs, and exportable reports.</p>
+        <ul class="tags"><li>React.js</li><li>C#/.NET</li><li>REST APIs</li><li>Pandas</li><li>SQL</li></ul>
+        <dl class="metrics"><div><dt>Records</dt><dd>1,000+</dd></div><div><dt>Ownership</dt><dd>End-to-end</dd></div><div><dt>Internship</dt><dd>7 months</dd></div></dl>
+      </article>
+      <article class="card">
+        <p class="label">Machine Learning · Data Science</p>
+        <h3><a href="https://github.com/arif-almusharafi/airbnb-price-analysis-and-prediction" target="_blank" rel="noopener noreferrer">Airbnb Price Analysis &amp; Prediction</a></h3>
+        <p class="desc">An end-to-end analysis of New York City Airbnb listings, exploring pricing factors and comparing regression models to predict listing prices.</p>
+        <ul class="tags"><li>Python</li><li>Pandas</li><li>scikit-learn</li><li>Seaborn</li><li>Jupyter</li></ul>
+        <dl class="metrics"><div><dt>Listings</dt><dd>48,895</dd></div><div><dt>Modeling</dt><dd>Regression</dd></div><div><dt>Workflow</dt><dd>End-to-end</dd></div></dl>
+      </article>
+      <article class="card">
+        <p class="label">Business Analytics · Data Visualization</p>
+        <h3><a href="https://github.com/arif-almusharafi/superstore-sales-analysis" target="_blank" rel="noopener noreferrer">Superstore Sales Analysis</a></h3>
+        <p class="desc">A retail-data analysis uncovering sales, profit, discount, product, customer-segment, regional, and time-based performance patterns.</p>
+        <ul class="tags"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Seaborn</li></ul>
+        <dl class="metrics"><div><dt>Data Fields</dt><dd>21</dd></div><div><dt>Insights</dt><dd>Sales</dd></div><div><dt>Analysis</dt><dd>Business</dd></div></dl>
+      </article>
+      <article class="card">
+        <p class="label">C Programming · Holberton School</p>
+        <h3><a href="https://github.com/arif-almusharafi/holbertonschool-printf" target="_blank" rel="noopener noreferrer">Custom _printf Implementation</a></h3>
+        <p class="desc">A simplified implementation of C's printf function using variadic arguments, format-string parsing, function decomposition, and low-level output.</p>
+        <ul class="tags"><li>C</li><li>Variadic Functions</li><li>Pointers</li><li>write()</li><li>Betty Style</li></ul>
+        <dl class="metrics"><div><dt>Specifiers</dt><dd>5</dd></div><div><dt>Output</dt><dd>Low-level</dd></div><div><dt>Memory</dt><dd>No malloc</dd></div></dl>
+      </article>
+      <article class="card">
+        <p class="label">Algorithms · Holberton School</p>
+        <h3><a href="https://github.com/arif-almusharafi/holbertonschool-sorting_algorithms" target="_blank" rel="noopener noreferrer">Sorting Algorithms in C</a></h3>
+        <p class="desc">Implementations of fundamental sorting algorithms with Big O analysis, covering arrays, doubly linked lists, recursion, and divide-and-conquer.</p>
+        <ul class="tags"><li>C</li><li>Big O</li><li>Arrays</li><li>Linked Lists</li><li>Recursion</li></ul>
+        <dl class="metrics"><div><dt>Algorithms</dt><dd>4</dd></div><div><dt>Analysis</dt><dd>Big O</dd></div><div><dt>Implementation</dt><dd>From scratch</dd></div></dl>
+      </article>
+      </div>
     </section>
-    <section class="signal"><span>01 / MACHINE LEARNING</span><span>02 / COMPUTER VISION</span><span>03 / DATA SCIENCE</span><span>04 / SOFTWARE DEVELOPMENT</span></section>
-    <section class="work shell" id="work"><div class="heading"><div><p class="eyebrow">SELECTED WORK</p><h2>Systems built for the real world.</h2></div><p>Projects where AI, data, and software engineering come together to solve concrete problems.</p></div><div class="project-list">
-      <article class="project"><div class="num">01</div><div><p class="label">Computer Vision · Graduation Project</p><h3>AI-Powered Safety Monitoring</h3><p class="desc">A real-time construction safety system that detects PPE violations, records alerts, and turns live camera feeds into actionable safety insights.</p><div class="tags"><span>YOLOv8</span><span>Python</span><span>Streamlit</span><span>OpenCV</span><span>SQLite</span></div><a class="project-link" href="https://github.com/arif-almusharafi/construction-safety-monitoring-yolov8" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a></div><div class="metrics"><div><strong>91%</strong><span>Precision</span></div><div><strong>88%</strong><span>mAP@50</span></div><div><strong>Live</strong><span>Detection</span></div></div></article>
-      <article class="project violet"><div class="num">02</div><div><p class="label">Full-Stack Analytics · Internship</p><h3>Procurement Intelligence Dashboard</h3><p class="desc">An end-to-end analytics platform for procurement teams—from raw-data preparation and database design to APIs, interactive KPIs, and exportable reports.</p><div class="tags"><span>React.js</span><span>C#/.NET</span><span>REST APIs</span><span>Pandas</span><span>SQL</span></div></div><div class="metrics"><div><strong>1,000+</strong><span>Records</span></div><div><strong>End-to-end</strong><span>Ownership</span></div><div><strong>7 months</strong><span>Internship</span></div></div></article>
-      <article class="project"><div class="num">03</div><div><p class="label">Machine Learning · Data Science</p><h3>Airbnb Price Analysis &amp; Prediction</h3><p class="desc">An end-to-end analysis of New York City Airbnb listings, exploring pricing factors and comparing regression models to predict listing prices.</p><div class="tags"><span>Python</span><span>Pandas</span><span>scikit-learn</span><span>Seaborn</span><span>Jupyter</span></div><a class="project-link" href="https://github.com/arif-almusharafi/airbnb-price-analysis-and-prediction" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a></div><div class="metrics"><div><strong>48,895</strong><span>Listings</span></div><div><strong>Regression</strong><span>Modeling</span></div><div><strong>End-to-end</strong><span>Workflow</span></div></div></article>
-      <article class="project violet"><div class="num">04</div><div><p class="label">Business Analytics · Data Visualization</p><h3>Superstore Sales Analysis</h3><p class="desc">A retail-data analysis uncovering sales, profit, discount, product, customer-segment, regional, and time-based performance patterns.</p><div class="tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span></div><a class="project-link" href="https://github.com/arif-almusharafi/superstore-sales-analysis" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a></div><div class="metrics"><div><strong>21</strong><span>Data Fields</span></div><div><strong>Sales</strong><span>Insights</span></div><div><strong>Business</strong><span>Analysis</span></div></div></article>
-      <article class="project"><div class="num">05</div><div><p class="label">C Programming · Holberton School</p><h3>Custom _printf Implementation</h3><p class="desc">A simplified implementation of C's printf function using variadic arguments, format-string parsing, function decomposition, and low-level output.</p><div class="tags"><span>C</span><span>Variadic Functions</span><span>Pointers</span><span>write()</span><span>Betty Style</span></div><a class="project-link" href="https://github.com/arif-almusharafi/holbertonschool-printf" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a></div><div class="metrics"><div><strong>5</strong><span>Specifiers</span></div><div><strong>Low-level</strong><span>Output</span></div><div><strong>No malloc</strong><span>Memory</span></div></div></article>
-      <article class="project violet"><div class="num">06</div><div><p class="label">Algorithms · Holberton School</p><h3>Sorting Algorithms in C</h3><p class="desc">Implementations of fundamental sorting algorithms with Big O analysis, covering arrays, doubly linked lists, recursion, and divide-and-conquer.</p><div class="tags"><span>C</span><span>Big O</span><span>Arrays</span><span>Linked Lists</span><span>Recursion</span></div><a class="project-link" href="https://github.com/arif-almusharafi/holbertonschool-sorting_algorithms" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a></div><div class="metrics"><div><strong>4</strong><span>Algorithms</span></div><div><strong>Big O</strong><span>Analysis</span></div><div><strong>From scratch</strong><span>Implementation</span></div></div></article>
-    </div></section>
-    <section class="experience shell" id="experience"><div><p class="eyebrow">EXPERIENCE & EDUCATION</p><h2>Building depth across AI and software.</h2></div><div class="timeline"><article><div class="date">JUN 2025 — JAN 2026</div><div><p>Center of Legal Studies &amp; Research</p><h3>Data Analytics &amp; Software Development Intern</h3><p class="muted">Led the full lifecycle of a procurement analytics platform: cleaning, database, backend APIs, frontend, and reporting.</p></div></article><article><div class="date">2021 — 2026</div><div><p>University of Ha'il</p><h3>Bachelor of Artificial Intelligence</h3><p class="muted">Focused on machine learning, deep learning, computer vision, and building applied AI systems.</p></div></article></div></section>
-    <section class="skills shell" id="skills"><div class="heading"><div><p class="eyebrow">CORE CAPABILITIES</p><h2>A practical AI toolkit.</h2></div></div><div class="skill-grid"><article><div class="icon">◉</div><h3>AI &amp; Machine Learning</h3><p>Machine Learning, Deep Learning, Neural Networks, Computer Vision, Object Detection, YOLOv8</p></article><article><div class="icon">⌁</div><h3>Data &amp; Analytics</h3><p>Pandas, NumPy, Data Cleaning, Data Preprocessing, Visualization, SQL</p></article><article><div class="icon">&lt;/&gt;</div><h3>Software Engineering</h3><p>Python, C, C#, React.js, Streamlit, REST APIs, Git &amp; GitHub</p></article></div></section>
+
+    <section id="experience">
+      <h2>Experience &amp; Education</h2>
+      <div class="timeline"><article><div class="date">JUN 2025 — JAN 2026</div><div><p>Center of Legal Studies &amp; Research</p><h3>Data Analytics &amp; Software Development Intern</h3><p class="muted">Led the full lifecycle of a procurement analytics platform: cleaning, database, backend APIs, frontend, and reporting.</p></div></article>
+      <article><div class="date">2021 — 2026</div><div><p>University of Ha'il</p><h3>Bachelor of Artificial Intelligence</h3><p class="muted">Focused on machine learning, deep learning, computer vision, and building applied AI systems.</p></div></article></div>
+    </section>
+
+    <section id="skills">
+      <h2>Tech Stack</h2>
+      <ul class="icons">
+      <li><img src="assets/icons/python.svg" width="48" height="48" alt="Python" title="Python"></li>
+      <li><img src="assets/icons/c.svg" width="48" height="48" alt="C" title="C"></li>
+      <li><img src="assets/icons/cs.svg" width="48" height="48" alt="C#" title="C#"></li>
+      <li><img src="assets/icons/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript"></li>
+      <li><img src="assets/icons/react.svg" width="48" height="48" alt="React" title="React"></li>
+      <li><img src="assets/icons/fastapi.svg" width="48" height="48" alt="FastAPI" title="FastAPI"></li>
+      <li><img src="assets/icons/flask.svg" width="48" height="48" alt="Flask" title="Flask"></li>
+      <li><img src="assets/icons/sqlite.svg" width="48" height="48" alt="SQLite" title="SQLite"></li>
+      <li><img src="assets/icons/mysql.svg" width="48" height="48" alt="MySQL" title="MySQL"></li>
+      <li><img src="assets/icons/postgresql.svg" width="48" height="48" alt="PostgreSQL" title="PostgreSQL"></li>
+      <li><img src="assets/icons/docker.svg" width="48" height="48" alt="Docker" title="Docker"></li>
+      <li><img src="assets/icons/git.svg" width="48" height="48" alt="Git" title="Git"></li>
+      <li><img src="assets/icons/linux.svg" width="48" height="48" alt="Linux" title="Linux"></li>
+      <li><img src="assets/icons/scikitlearn.svg" width="48" height="48" alt="scikit-learn" title="scikit-learn"></li>
+      <li><img src="assets/icons/tensorflow.svg" width="48" height="48" alt="TensorFlow" title="TensorFlow"></li>
+      <li><img src="assets/icons/opencv.svg" width="48" height="48" alt="OpenCV" title="OpenCV"></li>
+      </ul>
+      <div class="skills"><div><h3>AI &amp; Machine Learning</h3><p>Machine Learning, Deep Learning, Neural Networks, Computer Vision, Object Detection, YOLOv8</p></div><div><h3>Data &amp; Analytics</h3><p>Pandas, NumPy, Data Cleaning, Data Preprocessing, Visualization, SQL</p></div><div><h3>Software Engineering</h3><p>Python, C, C#, React.js, Streamlit, REST APIs, Git &amp; GitHub</p></div></div>
+    </section>
+
+    <section id="contact">
+      <h2>Connect</h2>
+      <p class="sub">Have an AI challenge in mind?</p>
+      <div class="badges">
+        <a class="badge" href="mailto:arif.m.almusharafi@gmail.com"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20a1 1 0 0 1 1 1v.6L12 13 1 5.6V5a1 1 0 0 1 1-1Zm-1 4 11 7.4L23 8v11a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V8Z"/></svg>Email</span><b>arif.m.almusharafi@gmail.com</b></a>
+        <a class="badge" href="https://www.linkedin.com/in/arif-almishrafi-45612b2a7" target="_blank" rel="noopener noreferrer"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</span><b>Arif Al-mishrafi</b></a>
+        <a class="badge" href="https://github.com/arif-almusharafi" target="_blank" rel="noopener noreferrer"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</span><b>arif-almusharafi</b></a>
+      </div>
+    </section>
   </main>
-  <footer class="shell" id="contact"><p class="eyebrow">LET'S BUILD SOMETHING MEANINGFUL</p><h2>Have an AI challenge in mind?</h2><a href="mailto:arif.m.almusharafi@gmail.com">arif.m.almusharafi@gmail.com ↗</a><div class="foot"><span>© 2026 ARIF AL-MUSHARAFI</span><span>AI ENGINEER · RIYADH</span></div></footer>
+  <div class="end"><svg class="wave back" viewBox="0 0 2400 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40Q150 0 300 40T600 40T900 40T1200 40T1500 40T1800 40T2100 40T2400 40V90H0Z"/></svg><svg class="wave front" viewBox="0 0 2400 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40Q150 0 300 40T600 40T900 40T1200 40T1500 40T1800 40T2100 40T2400 40V90H0Z"/></svg></div>
+  <footer>© 2026 Arif Al-Musharafi · AI Engineer · Riyadh</footer>
+  <script>
+    // Typing line, same phrases as the GitHub profile
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const lines = ['AI Engineer (Entry-Level)', 'Full-Stack AI Apps', 'Computer Vision + LLM Agents'];
+      const el = document.getElementById('typed');
+      let line = 0, n = lines[0].length, step = -1;
+      (function tick() {
+        el.textContent = lines[line].slice(0, n);
+        let wait = step > 0 ? 75 : 35;
+        if (step > 0 && n === lines[line].length) { step = -1; wait = 1800; }
+        else if (step < 0 && n === 0) { step = 1; line = (line + 1) % lines.length; wait = 300; }
+        else n += step;
+        setTimeout(tick, wait);
+      })();
+    }
+  </script>
 </body>
 </html>
